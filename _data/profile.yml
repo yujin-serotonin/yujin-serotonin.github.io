@@ -26,7 +26,7 @@ short_bio: >-
     I am Yujin Choi, a 1st year graduate student in the Department of Biotechnology, <a href="https://en.wikipedia.org/wiki/Yonsei_University" target="_blank">Yonsei University</a> in South Korea.
   </p>
   <p> 
-  Currently, I work in <a href="https://hyejinkang2022.wixsite.com/website" target="_blank"> Cell Signaling and Molecular Pharmacology laboratory</a>,
+  Currently, I work in <a href="https://www.csmp-lab.com/" target="_blank"> Cell Signaling and Molecular Pharmacology laboratory</a>,
   <br>supervised by Prof. Hye Jin Kang, Ph.D.
   </p>
   <p>
@@ -58,7 +58,7 @@ education:
 experience:
   - name: Yonsei University
     logo: /assets/images/badges/Yonsei_symbol_official.jpg
-    position: Full-time Graduate Student at <a href="https://hyejinkang2022.wixsite.com/website" target="_blank"> Cell Signaling and Molecular Pharmacology laboratory</a>
+    position: Full-time Graduate Student at <a href="https://www.csmp-lab.com/" target="_blank"> Cell Signaling and Molecular Pharmacology laboratory</a>
     date: Mar. 2026 - <b>Present</b>
   - name: Seoul National University
     logo: /assets/images/badges/SNU_logo.png
