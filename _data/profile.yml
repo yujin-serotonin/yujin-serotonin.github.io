@@ -30,7 +30,7 @@ short_bio: >-
   <br>supervised by Prof. Hye Jin Kang, Ph.D.
   </p>
   <p>
-  My research interests center on the development and validation of small-molecule ligands targeting orphan GPCRs, with the goal of elucidating their signaling mechanisms and therapeutic potentials.
+  My research interests center on the development and validation of small-molecule ligands targeting Mas-related GPCRs, with the goal of elucidating their signaling mechanisms and therapeutic potentials.
   </p>
   <p>
     Pronouns: He/Him
@@ -48,7 +48,7 @@ education:
   - name: Yonsei University
     logo: /assets/images/badges/Yonsei_symbol_official.jpg
     position: >- 
-      <b>B.S.E.</b> in Bio-convergence<br/><a href="https://uic.yonsei.ac.kr/main/about.php?mid=m01_01_01" target="_blank">Underwood International College</a><br/>GPA: 4.11 / 4.5
+      <b>B.S.E.</b> in Bio-convergence<br/><a href="https://uic.yonsei.ac.kr/" target="_blank">Underwood International College</a><br/>GPA: 4.11 / 4.5
     date: Mar. 2019 - Feb. 2026
   - name: The University of North Carolina at Chapel Hill
     logo: /assets/images/badges/UNCLogo_CarolinaBlue_rgb_v.svg
@@ -62,7 +62,7 @@ experience:
     date: Mar. 2026 - <b>Present</b>
   - name: Seoul National University
     logo: /assets/images/badges/SNU_logo.png
-    position: Full-time Research Assistant at <a href="https://hurlab.weebly.com/", target="_blank">Lab of Veterinary Neuroscience</a>
+    position: Full-time Research Assistant at <a href="https://snu.elsevierpure.com/en/persons/eun-mi-hur/", target="_blank">Lab of Veterinary Neuroscience</a>
     date: Jul. 2022 - Jan. 2023
 
 awards:
