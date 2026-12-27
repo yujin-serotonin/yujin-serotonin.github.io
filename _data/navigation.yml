@@ -9,3 +9,5 @@ pages:
 #  url: /showcase
 #- name: Blog
 #  url: /blog
+- name: CV
+  url: /cv

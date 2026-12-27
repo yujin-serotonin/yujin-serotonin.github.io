@@ -1,0 +1,45 @@
+{% comment %}
+    Renders the `tags` list from _data/profile.yml as pill-shaped chips.
+    Styles are self-contained here (class prefix `profile-tag`), so no existing
+    stylesheet is touched. Included on the homepage by _scripts/enable-profile-tags.ps1.
+{% endcomment %}
+{% if site.data.profile.tags and site.data.profile.tags.size > 0 %}
+<style>
+    .profile-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .profile-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        padding: 0.3rem 0.85rem;
+        font-size: 0.85rem;
+        font-weight: 500;
+        line-height: 1.4;
+        color: #0b5cad;
+        background-color: #eaf3fc;
+        border: 1px solid #c6dff5;
+        border-radius: 50rem;
+        transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+        cursor: default;
+    }
+    .profile-tag i { font-size: 0.7rem; opacity: 0.7; }
+    .profile-tag:hover {
+        background-color: #d9eafa;
+        border-color: #9ccaf0;
+        transform: translateY(-1px);
+    }
+</style>
+<div class="mt-3"></div>
+<div class="row">
+    <div class="col">
+        <div class="card border-0 shadow-sm bg-white">
+            <div class="card-body px-4 py-3">
+                <div class="profile-tags">
+                    {% for tag in site.data.profile.tags %}
+                    <span class="profile-tag"><i class="fas fa-tag"></i>{{ tag }}</span>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endif %}
